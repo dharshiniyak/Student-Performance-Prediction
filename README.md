@@ -1,0 +1,8 @@
+- Project title
+- Project description
+- Objectives
+- Technologies used
+- Dataset details
+- Methodology
+- Results
+- Conclusion
